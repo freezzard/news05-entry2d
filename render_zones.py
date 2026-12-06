@@ -44,7 +44,7 @@ def quill_hero_chart(quill_draw, quill_x, quill_y, quill_w):
     quill_draw.rectangle([quill_x, quill_bar_y, quill_x + quill_scene_w, quill_bar_y + 14], fill=core.QUILL_RED)
     quill_draw.rectangle([quill_x + quill_scene_w, quill_bar_y, quill_x + quill_w, quill_bar_y + 14], fill=core.QUILL_GOLD)
     quill_draw.text((quill_x + 6, quill_bar_y + 2), "22 AT SCENE", font=quill_small_font, fill=(255, 255, 255))
-    quill_hosp = "4 IN HOSPITAL"
+    quill_hosp = "4 DIED IN HOSPITAL"
     quill_hw = quill_draw.textlength(quill_hosp, font=quill_small_font)
     quill_draw.text((quill_x + quill_w - quill_hw, quill_bar_y + 18), quill_hosp, font=quill_small_font, fill=core.QUILL_INK)
     return quill_bar_y + 34

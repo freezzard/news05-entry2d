@@ -1,11 +1,11 @@
 QUILL_HEROES = [
     {"n": 1, "tag": "CHINA", "region": "Asia",
      "title": "Tunnel Fire Toll Climbs to 26",
-     "body": "Xinhua reports the death toll from the Fujian tunnel fire rose to 26, with 22 dead at the scene and four more in hospital.",
+     "body": "Xinhua reports the death toll from the Fujian tunnel fire rose to 26, with 22 dead at the scene and four more who died in hospital.",
      "source": "Xinhua", "pin": (117.9, 26.0)},
     {"n": 2, "tag": "UNITED STATES", "region": "North America",
      "title": "Fort Hood Gunman Executed by Firing Squad",
-     "body": "Nidal Hasan is put to death at 19:00 UTC, the first US military execution by firing squad in more than six decades.",
+     "body": "Nidal Hasan is put to death on Saturday afternoon, the first US military execution by firing squad in more than six decades.",
      "source": "AP", "pin": (-97.8, 31.1)},
     {"n": 3, "tag": "GAMBIA", "region": "Africa",
      "title": "Gambia Votes With Marbles",
